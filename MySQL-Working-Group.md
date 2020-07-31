@@ -3,11 +3,11 @@
 [![MySQL pinboard](https://img.shields.io/github/issues/detail/last-update/ansible/community/439.svg?label=pinboard+update)](https://github.com/ansible/community/issues/439)
 
 # MySQL Working Group
-*The MySQL Working Group collaborates on MySQL-related functionality (incl. MariaDB and ProxySQL) in Ansible.*
+*The MySQL Working Group collaborates on MySQL-related functionality (incl. MariaDB, Percona) in Ansible.*
 
 ## News
 - **We formed a Working Group to improve the MySQL-specific support in Ansible.**
-- We have [a MySQL pinboard](https://github.com/ansible/community/issues/439), subscribe to it to stay informed!
+- We have [a MySQL pinboard](https://github.com/ansible-collections/community.mysql/issues/12), subscribe to it to stay informed!
 
 ## Community
 |Name                     |GitHub (+ IRC)                                   |Role      |Affiliation           |
