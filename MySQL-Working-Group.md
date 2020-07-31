@@ -1,0 +1,40 @@
+[![Github mysql issues](https://img.shields.io/github/issues/ansible/ansible/mysql.svg?label=issues)](https://github.com/ansible/ansible/issues?q=is:open+is:issue+label:mysql)
+[![Github mysql PRs](https://img.shields.io/github/issues-pr/ansible/ansible/mysql.svg?label=pull+requests)](https://github.com/ansible/ansible/issues?q=is:open+is:pr+label:mysql)
+[![MySQL pinboard](https://img.shields.io/github/issues/detail/last-update/ansible/community/439.svg?label=pinboard+update)](https://github.com/ansible/community/issues/439)
+
+# MySQL Working Group
+*The MySQL Working Group collaborates on MySQL-related functionality (incl. MariaDB and ProxySQL) in Ansible.*
+
+## News
+- **We formed a Working Group to improve the MySQL-specific support in Ansible.**
+- We have [a MySQL pinboard](https://github.com/ansible/community/issues/439), subscribe to it to stay informed!
+
+## Community
+|Name                     |GitHub (+ IRC)                                   |Role      |Affiliation           |
+|:------------------------|:------------------------------------------------|:---------|:---------------------|
+|**Benjamin Malynovytch** |[bmalynovytch](https://github.com/bmalynovytch)  |Lead      |AdmanTIC / Independent|
+|Andrew Klychkov          |[Andersson007](https://github.com/Andersson007) / andersson007_ |Developer / Reviewer|Independent         |
+|Josh Bladen              |[Xyon](https://github.com/Xyon) / unacceptable   |Reviewer  |Independent           |
+|Tom Hodder               |[tolland](https://github.com/tolland)            |Reviewer  |Independent           |
+|Kovtunenko Oleksandr     |[Alexander198961](https://github.com/Alexander198961)|Reviewer|Independent         |
+|Ben Mildren              |[bmildren](https://github.com/bmildren) / persysted |Reviewer |Independent         |
+
+*Add yourself to this list as a [Reviewer (help review PRs)](https://github.com/ansible/community/wiki/Roles#reviewer)
+or as a [Member (discuss issues/roadmap)](https://github.com/ansible/community/wiki/Roles#member).*
+
+## Ideas
+-
+
+## Action plan
+
+### Next release
+- Review open pull-requests --
+  [community.mysql](https://github.com/ansible-collections/community.mysql/pulls), [ansible/ansible](https://github.com/ansible/ansible/pulls?q=is:pr+is:open+label:mysql)
+- Review open issues --
+  [[open issues|https://github.com/ansible-collections/community.mysql/issues]]
+
+### future
+- **TBD**
+
+## Links
+- **TBD**
