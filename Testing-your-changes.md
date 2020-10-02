@@ -1,12 +1,16 @@
 ## For what it is worth
 
-Tests are extremely important for stability of stuff in this repository, so:
+Tests are extremely important for stability of stuff in this repository.
 
-* cover your changes as completely as possible
+In order to make sure your changes will not break anything / you fixed a bug / nobody can break the added functionality later:
+
+* cover the case as completely as possible
 
 * be sure your tests cover `check_mode` if applicable
 
 * be sure that functionality that can be affected by your changes is also covered, if not, cover it
+
+* fixing a bug, write tests before changing related code, run them to see the bug exists. Then fix the bug, run the tests again to see the bug does not appear any more
 
 ## Useful references
 
