@@ -1,8 +1,21 @@
+## For what it is worth
+
+Tests are extremely important for stability of stuff in this repository, so:
+
+* cover your changes as completely as possible
+
+* be sure your tests cover `check_mode` if applicable
+
+* be sure that functionality that can be affected by your changes is also covered, if not, cover it
+
 ## Useful references
 
 * [Testing Ansible](https://docs.ansible.com/ansible/latest/dev_guide/testing.html)
+
 * [Integration testing](https://docs.ansible.com/ansible/latest/dev_guide/testing_integration.html)
+
 * [Sanity testing](https://docs.ansible.com/ansible/latest/dev_guide/testing_sanity.html)
+
 * [Unit testing](https://docs.ansible.com/ansible/latest/dev_guide/testing_units.html)
 
 ## Prerequisites
