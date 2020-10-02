@@ -1,4 +1,4 @@
-## For what it is worth
+## For what we must have tests whenever possible
 
 Tests are extremely important for stability of stuff in this repository.
 
