@@ -44,19 +44,19 @@ We are assuming that you:
 
 4. Run `source hacking/env-setup`.
 
+Note: Steps 2-4 are needed if you want to use devel version of `ansible-test` utility.
+
 ## Run integration tests
 
-1. Be sure you ran `source hacking/env-setup` as described above.
+1. Go to the `community.mysql` repository root directory.
 
-2. Go to the `community.mysql` repository root directory.
-
-3. Run (change `test_mysql_query` to an appropriate test directory name):
+2. Run (change `test_mysql_query` to an appropriate test directory name):
 
    `ansible-test integration test_mysql_query --docker --docker-no-pull -vvv > /tmp/test.log`
 
    Be sure you use **default** docker container, use the `--docker default` or just `--docker` command-line option.
 
-4. If something goes wrong, you can check the output stored in `/tmp/test.log`.
+3. If something goes wrong, you can check the output stored in `/tmp/test.log`.
 
 ## Run sanity tests
 
