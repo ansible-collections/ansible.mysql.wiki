@@ -28,6 +28,10 @@ We are assuming that you:
 
 * downloaded [community.mysql](https://github.com/ansible-collections/community.mysql) repository
 
+* create directories `ansible_collections/general` in your home directory
+
+* move the repository `mv community.mysql ansible_collections/general/mysql`
+
 * made some changes
 
 * added integration tests that cover your changes to one of the files in the `tests/integration/targets/test_mysql_*` directory (or you just want to run existing tests in order to check that your changes do not break currently covered code)
