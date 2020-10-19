@@ -48,7 +48,7 @@ We are assuming that you:
 
 4. Run `source hacking/env-setup`.
 
-Note: Steps 2-4 are needed if you want to use devel version of `ansible-test` utility.
+Note: Steps 2-4 are needed if you want to use devel version of `ansible-test` utility (which is recommended).
 
 ## Run integration tests
 
