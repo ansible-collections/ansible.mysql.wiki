@@ -28,9 +28,9 @@ We are assuming that you:
 
 * downloaded [community.mysql](https://github.com/ansible-collections/community.mysql) repository
 
-* created directories `ansible_collections/general` in your home directory
+* created directories `ansible_collections/community` in your home directory
 
-* moved the repository `mv community.mysql ansible_collections/general/mysql`
+* moved the repository `mv community.mysql ansible_collections/community/mysql`
 
 * made some changes
 
