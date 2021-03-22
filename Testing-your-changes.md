@@ -22,6 +22,8 @@ In order to make sure your changes will not break anything / you fixed a bug / n
 
 * [Unit testing](https://docs.ansible.com/ansible/latest/dev_guide/testing_units.html)
 
+* [Making your PR merge-worthy](https://docs.ansible.com/ansible/devel/community/development_process.html#making-your-pr-merge-worthy)
+
 ## Prerequisites
 
 We are assuming that you:
