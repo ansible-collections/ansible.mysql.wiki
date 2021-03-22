@@ -1,3 +1,7 @@
+**NOTE:** For a complete guide, see [Contributing](../Contributing)
+
+***
+
 ## For what we should have tests whenever possible
 
 Tests are extremely important for stability of stuff in this repository.
