@@ -2,7 +2,7 @@
 
 ***
 
-## For what we should have tests whenever possible
+## What should we have tests for, whenever possible
 
 Tests are extremely important for stability of stuff in this repository.
 
