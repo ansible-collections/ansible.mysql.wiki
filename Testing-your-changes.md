@@ -1,4 +1,4 @@
-**NOTE:** For a complete guide, see [Contributing](../Contributing)
+**NOTE:** For a complete guide, see [Contributing](wiki/Contributing)
 
 ***
 
