@@ -9,7 +9,7 @@
 - We have [a MySQL pinboard](https://github.com/ansible-collections/community.mysql/issues/12), subscribe to it to stay informed!
 
 ## Community
-|Name                     |GitHub (+ IRC)                                   |Role      |Affiliation           |
+|Name                     |GitHub (+ Matrix/Libera.Chat IRC)                                   |Role      |Affiliation           |
 |:------------------------|:------------------------------------------------|:---------|:---------------------|
 |**Benjamin Malynovytch** |[bmalynovytch](https://github.com/bmalynovytch)  |Lead      |AdmanTIC / Independent|
 |Andrew Klychkov          |[Andersson007](https://github.com/Andersson007) / andersson007_ |Developer / Reviewer|Independent         |
