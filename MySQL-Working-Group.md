@@ -19,6 +19,7 @@
 |Ben Mildren              |[bmildren](https://github.com/bmildren) / persysted |Reviewer |Independent         |
 |Jorge Rodriguez          |[Jorge-Rodriguez](https://github.com/Jorge-Rodriguez) |Reviewer  |Futurice / Independent  |
 |Laurent Indermühle       |[laurent-indermuehle](https://github.com/laurent-indermuehle)|Reviewer|Independent|
+|Gabriel PREDA            |[eRadical](https://github.com/eRadical)|Member|Independent|
 
 *Add yourself to this list as a [Reviewer (help review PRs)](https://github.com/ansible/community/wiki/Roles#reviewer)
 or as a [Member (discuss issues/roadmap)](https://github.com/ansible/community/wiki/Roles#member).*
