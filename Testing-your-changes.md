@@ -46,15 +46,7 @@ We are assuming that you:
 
 ## Prepare testing environment
 
-1. Install docker daemon on your system, run it.
-
-2. Download [ansible-core](https://github.com/ansible/ansible) repository.
-
-3. Go to the downloaded repository `cd ansible`.
-
-4. Run `source hacking/env-setup` there.
-
-Note: Steps 2-4 are needed if you want to use devel version of `ansible-test` utility (which is recommended).
+1. Install 'podman' and 'make' on your system.
 
 ## Run integration tests
 
@@ -62,11 +54,17 @@ Note: Steps 2-4 are needed if you want to use devel version of `ansible-test` ut
 
 2. Run (change `test_mysql_query` to an appropriate test directory name if needed):
 
-   `ansible-test integration test_mysql_query --docker -vvv > /tmp/test.log`
+   ```sh
+   make \
+   ansible="stable-2.14" \
+   db_engine_version="mysql:5.7.40" \
+   python="3.8" \
+   connector="pymysql==0.7.11" \
+   docker_image="ghcr.io/community.mysql/test-container-my57-py38-pymysql0711:latest" \
+   target="test_mysql_query"
+   ```
 
-   Be sure you use **default** docker container, use the `--docker default` or just `--docker` command-line option as in the example above.
-
-3. If something goes wrong, you can check the output stored in `/tmp/test.log`.
+You can learn more about integration tests in [TESTING.md](https://github.com/ansible-collections/community.mysql/blob/main/TESTING.md)
 
 ## Run sanity tests
 
