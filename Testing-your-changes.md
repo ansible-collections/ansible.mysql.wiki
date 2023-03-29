@@ -46,21 +46,22 @@ We are assuming that you:
 
 ## Prepare testing environment
 
-1. Install 'podman' and 'make' on your system.
+1. Install 'python', 'pip', 'virtualenv', 'podman' and 'make' on your system.
 
 ## Run integration tests
 
 1. Be sure you are in the `ansible_collections/community/mysql` directory (see the section above).
 
-2. Run (change `test_mysql_query` to an appropriate test directory name if needed):
+2. Run (change `test_mysql_query` to an appropriate test target name if needed):
 
    ```sh
    make \
    ansible="stable-2.14" \
-   db_engine_version="mysql:5.7.40" \
-   python="3.8" \
-   connector="pymysql==0.7.11" \
-   docker_image="ghcr.io/community.mysql/test-container-my57-py38-pymysql0711:latest" \
+   db_engine_name="mariadb" \
+   db_engine_version="10.6.11" \
+   python="3.9" \
+   connector_name="pymysql" \
+   connector_version="0.9.3" \
    target="test_mysql_query"
    ```
 
