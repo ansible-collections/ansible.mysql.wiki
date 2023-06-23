@@ -11,7 +11,7 @@
 ## Community
 |Name                     |GitHub (+ Matrix/Libera.Chat IRC)                                   |Role      |Affiliation           |
 |:------------------------|:------------------------------------------------|:---------|:---------------------|
-|**Benjamin Malynovytch** |[bmalynovytch](https://github.com/bmalynovytch)  |Lead      |AdmanTIC / Independent|
+|**VACANT** |   |Lead      | |
 |Andrew Klychkov          |[Andersson007](https://github.com/Andersson007) / andersson007_ |Developer / Reviewer|Independent         |
 |Josh Bladen              |[Xyon](https://github.com/Xyon) / unacceptable   |Reviewer  |Independent           |
 |Tom Hodder               |[tolland](https://github.com/tolland)            |Reviewer  |Independent           |
