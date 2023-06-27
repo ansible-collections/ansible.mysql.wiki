@@ -11,8 +11,7 @@
 ## Community
 |Name                     |GitHub (+ Matrix/Libera.Chat IRC)                                   |Role      |Affiliation           |
 |:------------------------|:------------------------------------------------|:---------|:---------------------|
-|**VACANT** |   |Lead      | |
-|Andrew Klychkov          |[Andersson007](https://github.com/Andersson007) / andersson007_ |Developer / Reviewer|Independent         |
+|Andrew Klychkov          |[Andersson007](https://github.com/Andersson007) / andersson007_ |Lead|Independent         |
 |Josh Bladen              |[Xyon](https://github.com/Xyon) / unacceptable   |Reviewer  |Independent           |
 |Tom Hodder               |[tolland](https://github.com/tolland)            |Reviewer  |Independent           |
 |Kovtunenko Oleksandr     |[Alexander198961](https://github.com/Alexander198961)|Reviewer|Independent         |
